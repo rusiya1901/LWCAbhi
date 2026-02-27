@@ -1,0 +1,17 @@
+<template>
+    <lightning-card title="Hello World" icon-name="standard:account">
+        <div class="slds-m-around_medium">
+            <p>Hello, {greeting}!</p>
+            <lightning-input
+                label="Name"
+                value={name}
+                onchange={handleNameChange}>
+            </lightning-input>
+            <lightning-button
+                label="Say Hello"
+                onclick={handleClick}
+                class="slds-m-top_small">
+            </lightning-button>
+        </div>
+    </lightning-card>
+</template>
